@@ -7,7 +7,7 @@
 
 **Community Simulated Drift Competition**
 
-CSDC（Community Simulated Drift Competition）是基于 Assetto Corsa （神力科莎）开展的虚拟漂移社区赛事组织，汇聚了来自中国大陆及台湾地区、拥有不同模拟赛车经历的漂移爱好者。
+CSDC（Community Simulated Drift Competition）是基于 Assetto Corsa （神力科莎）开展的虚拟漂移社区赛事组织，汇聚了来自中国各个地区、拥有不同模拟赛车经历的漂移爱好者。
 
 CSDC 致力于推动国内神力科莎模拟漂移社区的规范化发展，通过建立统一、公平、专业的赛事标准与竞技环境，提升模拟漂移领域的整体竞技水平，促进漂移技术交流与社区文化的发展。
 
