@@ -167,8 +167,3 @@ const sponsors = [
 */
 ];
 
-const standingsSeason = "2026 赛季";
-const standings = [
-  // 示例格式：{ rank: 1, name: "车手姓名", number: "07", team: "车队名称", rounds: [25, 18, 0], total: 43 }
-];
-const standingsRounds = ["第一站", "第二站", "第三站"];

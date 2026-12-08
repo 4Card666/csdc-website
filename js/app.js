@@ -132,17 +132,6 @@ if (homeSponsors) {
     if (total) total.textContent = `${sponsors.length} 家合作伙伴`;
   }
 
-  const standingsTable = (items, compact = false) => {
-    if (!items.length) return emptyState("积分榜尚未发布", "将主办方核定的车手积分录入 js/data.js 的 standings 数组。", "empty-state-wide");
-    const rounds = standingsRounds || [];
-    return `<div class="table-scroll"><table class="standings-table"><thead><tr><th>排名</th><th>车手</th><th>车队</th>${compact ? "" : rounds.map(r => `<th>${escapeHTML(r)}</th>`).join("")}<th>总积分</th></tr></thead><tbody>${[...items].sort((a,b) => Number(a.rank || 999) - Number(b.rank || 999)).map(item => `<tr><td><span class="rank-number ${Number(item.rank) <= 3 ? "rank-top" : ""}">${escapeHTML(item.rank)}</span></td><td><strong>${escapeHTML(item.name)}</strong><span class="table-sub">#${escapeHTML(item.number || "—")}</span></td><td>${escapeHTML(item.team || "—")}</td>${compact ? "" : rounds.map((_,i) => `<td>${escapeHTML((item.rounds || [])[i] ?? "—")}</td>`).join("")}<td class="points-cell">${escapeHTML(item.total ?? "—")}</td></tr>`).join("")}</tbody></table></div>`;
-  };
-  const homeStandings = document.getElementById("home-standings");
-  if (homeStandings) homeStandings.innerHTML = standingsTable(standings.slice(0, 5), true);
-  const allStandings = document.getElementById("standings-table");
-  if (allStandings) allStandings.innerHTML = standingsTable(standings, false);
-  const seasonLabel = document.getElementById("standings-season");
-  if (seasonLabel) seasonLabel.textContent = standingsSeason || "赛季积分";
 });
 
 function emptyState(title, description, extraClass = "") {
