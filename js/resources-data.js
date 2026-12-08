@@ -148,7 +148,29 @@ window.CSDCResources = [
     sizeMB: 0.1,
     featured: false,
     downloadUrl: "https://pan.baidu.com/s/19xj20J67KQdDFFZ58GQZvg?pwd=7bb4",
-  }, 
+  },
+    {
+    id: "sanya-2026",
+    title: "CSDC 2026 S3 三亚街道站",
+    category: "track",
+    type: "track",
+    tags: ["CSDC", "2026", "S3", "三亚"],
+    description: "2026 赛季使用的宁波国际赛车场资源",
+    sizeMB: 73.63,
+    featured: false,
+    downloadUrl: "https://modsfire.com/Hjbl11LBesAFa19",
+  },
+    {
+    id: "jingang-2026",
+    title: "CSDC 2026 S3 北京金港国际赛车场",
+    category: "track",
+    type: "track",
+    tags: ["CSDC", "2026", "S3", "北京"，"金港"],
+    description: "2026 赛季使用的北京金港国际赛车场资源",
+    sizeMB: 73.63,
+    featured: false,
+    downloadUrl: "https://modsfire.com/JHw7FIVd6VAifKG",
+  },
 
   // 示例结构（请复制后填写真实内容，不要保留示例占位值）：
   // {
