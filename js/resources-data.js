@@ -165,7 +165,7 @@ window.CSDCResources = [
     title: "CSDC 2026 S3 北京金港国际赛车场",
     category: "track",
     type: "track",
-    tags: ["CSDC", "2026", "S3", "北京"，"金港"],
+    tags: ["CSDC", "2026", "S3", "北京", "金港"],
     description: "2026 赛季使用的北京金港国际赛车场资源",
     sizeMB: 73.63,
     featured: false,
