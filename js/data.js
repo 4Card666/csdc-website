@@ -143,10 +143,10 @@ const schedule = [
   ];
 
 const news = [
-  { type: "CSDC官网内测中", date: "2026-10-16", title: "CSDC 官网内测中", summary: "欢迎来到CSDC模拟漂移赛官网。赛事规则、参赛车手与赛程信息将陆续更新，请关注后续公告。网站当前仅对2026赛季的TOP 10车手和相关人员开放，公测前请勿外传网址。", pinned: true },
-  { type: "赞助相关", date: "2026-10-18", title: "赞助我们", summary: "CSDC诚招各路赞助商，同时也欢迎为爱发电的人士！有意向请联系V：L001AX（安心）", pinned: false },
-  { type: "网站持续更新", date: "2026-10-18", title: "网站信息持续更新中", summary: "网站信息持续更新中，有修改需求请联系V：itz4Card（itz4Card）。", pinned: false },
-  { type: "AIDC相关资讯", date: "2026-10-18", title: "AIDC报名入口", summary: "CSDC 联动赛事：AIDC 模拟漂移竞赛车手招募正式开启！详情前往https://aidc-drift.pages.dev/了解", pinned: false }
+  { type: "CSDC官网内测中", date: "2026-10-16", title: "CSDC 官网内测中", summary: "欢迎来到CSDC模拟漂移赛官网。赛事规则、参赛车手与赛程信息将陆续更新，请关注后续公告。网站当前仅对2026赛季的年度TOP 10和网站相关人员开放，公测前请勿外传网址！", pinned: true },
+  { type: "赞助相关", date: "2026-10-18", title: "赞助我们", summary: "CSDC诚招各路赞助商，同时也欢迎为爱发电的人士！有意向请联系V：L001AX（安心）。", pinned: false },
+  { type: "网站持续更新", date: "2026-10-18", title: "网站信息持续更新中", summary: "网站信息持续更新中，有修改需求或若发现bug请尽快联系V：itz4Card（itz4Card）进行上报。", pinned: true },
+  { type: "AIDC相关资讯", date: "2026-10-18", title: "AIDC报名入口", summary: "CSDC 联动赛事：AIDC 模拟漂移竞赛车手招募正式开启！详情前往https://aidc-drift.pages.dev/了解。", pinned: false }
   /*
   格式：{ type: "？", date: "？", title: "？", summary: "？", pinned: true/false }
   true为置顶，false为不置顶，可同时置顶多个公告
