@@ -143,7 +143,7 @@ const schedule = [
   ];
 
 const news = [
-  { type: "公告", date: "2026-10-16", title: "CSDC 官网内测中", summary: "欢迎来到CSDC模拟漂移赛的官网。赛事规则、参赛车手与赛程信息将陆续更新，请关注后续公告。网站当前仅在安心俱乐部内部群进行内测，请勿外传网址。", pinned: true },
+  { type: "公告", date: "2026-10-16", title: "CSDC 官网内测中", summary: "欢迎来到CSDC模拟漂移赛的官网。赛事规则、参赛车手与赛程信息将陆续更新，请关注后续公告。网站当前仅对2026年度TOP 10车手和相关人员开放，请勿外传网址。", pinned: true },
   { type: "赞助相关", date: "2026-10-18", title: "赞助我们", summary: "CSDC诚招各路赞助商，同时也欢迎为爱发电的人士！有意向请联系V：L001AX（安心）", pinned: false },
   { type: "车手信息", date: "2026-10-18", title: "车手阵容持续更新中", summary: "车手名单持续更新中，有更新或修改需求请联系V：itz4Card（itz4Card）。", pinned: false },
   { type: "赛事动态", date: "2026-10-18", title: "赛事信息发布中", summary: "赛事举办时间、赛道安排等信息确认后，将在赛程安排页面统一发布。", pinned: false }
