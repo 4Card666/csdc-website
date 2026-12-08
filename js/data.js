@@ -1,6 +1,6 @@
 /*
-  修改车手、赛程、公告和新闻时，主要编辑这个文件即可。
-  注意：保留引号、逗号和中括号等符号。
+  修改车手、赛程、公告和新闻时，主要编辑这个文件即可
+  注意：保留引号、逗号和中括号等符号，不要使用中文的角标
 */
 
 const drivers = [
@@ -134,11 +134,13 @@ const schedule = [
   /*
   格式：{ round: "？？？？ ROUND ？", title: "？", date: "？.？.？", track: "？", format: "？？赛", status: "？", statusType: "？" },
   常用状态对照表
-  比赛状态	 status	  statusType
-  尚未公布	"待公布"	  "upcoming"
-  即将开始	"即将开始"	"upcoming"
-  正在进行	"进行中"	  "ongoing"
-  已经结束	"已结束"	  "finished"
+  比赛状态	   status	  statusType
+  尚未公布	  "待公布"	  "upcoming"
+  即将开始	 "即将开始"	"upcoming"
+  正在进行	  "进行中"	  "ongoing"
+  已经结束	  "已结束"	  "finished"
+  因为来不及更新所以一般都只设置为待公布、即将开始或已结束，如果你真的有时间手动更新“进行中”的话那我只能说牛逼我给你了哥
+  赛道链接支持modsfire和国内常见的主流网盘，这里建议使用百度或夸克
 */
   ];
 
@@ -149,7 +151,7 @@ const news = [
   { type: "AIDC相关资讯", date: "2026-10-18", title: "AIDC报名入口", summary: "CSDC 联动赛事：AIDC 模拟漂移竞赛车手招募正式开启！详情前往https://aidc-drift.pages.dev/了解。", pinned: false }
   /*
   格式：{ type: "？", date: "？", title: "？", summary: "？", pinned: true/false }
-  true为置顶，false为不置顶，可同时置顶多个公告
+  true为置顶，false为不置顶，可同时置顶多个公告，置顶时公告位置不变仅会有公告方框顶部的红条
   */
   ];
   
